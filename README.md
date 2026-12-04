@@ -1,3 +1,7 @@
+> Independent personal prototype; not an official Tesco product, service, communication, or endorsement. Sample records, metrics, and financial figures are illustrative. This is not official process guidance.
+
+---
+
 # Tesco | Store Colleague eXperience | Innovation Hub
 
 A Tesco-inspired web-based idea intake and tracking prototype using Tesco blue, red accents, and red/amber/green (RAG) gate-readiness indicators. Teammates can submit an idea, browse and filter the idea pipeline, and follow each idea through five New Product Introduction (NPI) phases:
